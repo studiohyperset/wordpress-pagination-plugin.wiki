@@ -1,0 +1,1 @@
+* [Troubleshooting](https://github.com/studiohyperset/wordpress-pagination-plugin/wiki/Troubleshooting)
